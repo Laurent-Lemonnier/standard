@@ -1,0 +1,130 @@
+{
+  "comparison": {
+    "agree": 9,
+    "cases": 9,
+    "disagree": [],
+    "expected_sha256": "d3a03defb982d6df2a112d69ccc38b0f958c75737cf1e11b4d9282df944deac2"
+  },
+  "corpus": "edge-cases",
+  "keys_sha256": {
+    "approver": "52bc6a42249f9297ff900b1a83d5c973f8f30e66049db2c3d5065ec42cdb9f5b",
+    "observer": "361ffed25ba48f542be9fd7a6972e0a1efb1912e2cbc16f248185349621f8a61"
+  },
+  "reader": "stafordtituss-reader, clean-room from the v2 corpus rules",
+  "relies_on": "Signatures are checked against the corpus's preconfigured test keys: keys/approver.pem for the approval, keys/observer.pem for the observation and the binding. The link between an approval and an observation rests solely on the observer's signed binding: this reader relies on the observer's assertion that its observation concerns the approval named by digest, and on the approver only for the approved value. It does not establish real-world authority, the truth of the observation, completeness, access control or unlinkability.",
+  "results": {
+    "edge/approval-withheld": {
+      "binding": "missing_record",
+      "missing_records": [
+        "approval"
+      ],
+      "signatures": {
+        "approval": "missing",
+        "binding": "valid",
+        "observation": "valid"
+      },
+      "verdict": "indeterminate"
+    },
+    "edge/binding-from-other-scenario": {
+      "binding": "unrelated",
+      "mismatches": {
+        "approval": {
+          "supplied_sha256": "cd971c6ceb54384d91ed27397bef7175382444658ef6c9a4c5ed142017a381bf",
+          "target_sha256": "aec848065a497d1ede10d2c391cdc4ced9bc99dfb1d4523c0082abb11c0fc194"
+        },
+        "observation": {
+          "supplied_sha256": "e7412e4134e87d7aa5c8060a510de3e2151c9590a26cf7973b409725b8cf838c",
+          "target_sha256": "348c6354c6aeb71709bd958d067cff432d67a32b36c1bc425872d88cefecf8d2"
+        }
+      },
+      "signatures": {
+        "approval": "valid",
+        "binding": "valid",
+        "observation": "valid"
+      },
+      "verdict": "indeterminate"
+    },
+    "edge/binding-withheld-bad-signature": {
+      "binding": "missing",
+      "notes": [
+        "evidence error in: approval"
+      ],
+      "signatures": {
+        "approval": "invalid",
+        "binding": "missing",
+        "observation": "valid"
+      },
+      "verdict": "invalid_evidence"
+    },
+    "edge/context-only": {
+      "binding": "missing",
+      "signatures": {
+        "approval": "missing",
+        "binding": "missing",
+        "observation": "missing"
+      },
+      "verdict": "indeterminate"
+    },
+    "edge/json-without-signature": {
+      "binding": "unchecked",
+      "notes": [
+        "observation: JSON without signature",
+        "evidence error in: observation"
+      ],
+      "signatures": {
+        "approval": "valid",
+        "binding": "valid",
+        "observation": "incomplete"
+      },
+      "verdict": "invalid_evidence"
+    },
+    "edge/observation-as-approval": {
+      "binding": "unchecked",
+      "notes": [
+        "evidence error in: approval"
+      ],
+      "signatures": {
+        "approval": "invalid",
+        "binding": "valid",
+        "observation": "valid"
+      },
+      "verdict": "invalid_evidence"
+    },
+    "edge/signature-65-bytes": {
+      "binding": "unchecked",
+      "notes": [
+        "binding: signature is 65 bytes, not 64",
+        "evidence error in: binding"
+      ],
+      "signatures": {
+        "approval": "valid",
+        "binding": "invalid",
+        "observation": "valid"
+      },
+      "verdict": "invalid_evidence"
+    },
+    "edge/signature-without-json": {
+      "binding": "unchecked",
+      "notes": [
+        "observation: signature without JSON",
+        "evidence error in: observation"
+      ],
+      "signatures": {
+        "approval": "valid",
+        "binding": "valid",
+        "observation": "incomplete"
+      },
+      "verdict": "invalid_evidence"
+    },
+    "edge/unrelated-file-added": {
+      "binding": "verified",
+      "signatures": {
+        "approval": "valid",
+        "binding": "valid",
+        "observation": "valid"
+      },
+      "verdict": "matches_approval"
+    }
+  },
+  "rules": "Laurent-Lemonnier/standard@0e1a498b83d3d4314c90669b5ec0ac106e6efa42 interop/audit-selective-disclosure-v2 archive README.md"
+}

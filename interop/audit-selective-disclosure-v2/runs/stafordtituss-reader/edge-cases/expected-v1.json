@@ -1,0 +1,29 @@
+{
+  "edge/approval-withheld": {
+    "verdict": "indeterminate"
+  },
+  "edge/binding-from-other-scenario": {
+    "verdict": "invalid_evidence"
+  },
+  "edge/binding-withheld-bad-signature": {
+    "verdict": "invalid_evidence"
+  },
+  "edge/context-only": {
+    "verdict": "indeterminate"
+  },
+  "edge/json-without-signature": {
+    "verdict": "invalid_evidence"
+  },
+  "edge/observation-as-approval": {
+    "verdict": "invalid_evidence"
+  },
+  "edge/signature-65-bytes": {
+    "verdict": "invalid_evidence"
+  },
+  "edge/signature-without-json": {
+    "verdict": "invalid_evidence"
+  },
+  "edge/unrelated-file-added": {
+    "verdict": "matches_approval"
+  }
+}
