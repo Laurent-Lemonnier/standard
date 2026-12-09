@@ -1,0 +1,200 @@
+{
+  "deployment/bad-signature": {
+    "binding": "unchecked",
+    "signatures": {
+      "approval": "valid",
+      "binding": "invalid",
+      "observation": "valid"
+    },
+    "verdict": "invalid_evidence"
+  },
+  "deployment/binding-withheld": {
+    "binding": "missing",
+    "signatures": {
+      "approval": "valid",
+      "binding": "missing",
+      "observation": "valid"
+    },
+    "verdict": "indeterminate"
+  },
+  "deployment/different-value": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "differs_from_approval"
+  },
+  "deployment/full": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "matches_approval"
+  },
+  "deployment/limited": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "matches_approval"
+  },
+  "deployment/malformed-utf8": {
+    "binding": "unchecked",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "invalid_evidence"
+  },
+  "deployment/unrelated-binding": {
+    "binding": "unrelated",
+    "mismatches": {
+      "observation": {
+        "supplied_sha256": "6f890e41967511a6c3a39143652359de30895c90f56745e6c91d5961d8e531de",
+        "target_sha256": "dc4ba026f6a98cbd3a6265d91c3a8e99386564fe7e660849f55300f38b71be5f"
+      }
+    },
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "indeterminate"
+  },
+  "deployment/utf8": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "matches_approval"
+  },
+  "insurance/bad-signature": {
+    "binding": "unchecked",
+    "signatures": {
+      "approval": "valid",
+      "binding": "invalid",
+      "observation": "valid"
+    },
+    "verdict": "invalid_evidence"
+  },
+  "insurance/binding-withheld": {
+    "binding": "missing",
+    "signatures": {
+      "approval": "valid",
+      "binding": "missing",
+      "observation": "valid"
+    },
+    "verdict": "indeterminate"
+  },
+  "insurance/different-value": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "differs_from_approval"
+  },
+  "insurance/full": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "matches_approval"
+  },
+  "insurance/limited": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "matches_approval"
+  },
+  "insurance/unrelated-binding": {
+    "binding": "unrelated",
+    "mismatches": {
+      "observation": {
+        "supplied_sha256": "4c8fdecfe1e351935c860a267b53e1eea44c9f2904b40a0efd393ce931dc0895",
+        "target_sha256": "0930a19cf26b316f2ba7de14fadc21d254aa1140a73b4abdd5973d184a3c4f3c"
+      }
+    },
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "indeterminate"
+  },
+  "refund/bad-signature": {
+    "binding": "unchecked",
+    "signatures": {
+      "approval": "valid",
+      "binding": "invalid",
+      "observation": "valid"
+    },
+    "verdict": "invalid_evidence"
+  },
+  "refund/binding-withheld": {
+    "binding": "missing",
+    "signatures": {
+      "approval": "valid",
+      "binding": "missing",
+      "observation": "valid"
+    },
+    "verdict": "indeterminate"
+  },
+  "refund/different-value": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "differs_from_approval"
+  },
+  "refund/full": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "matches_approval"
+  },
+  "refund/limited": {
+    "binding": "verified",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "matches_approval"
+  },
+  "refund/unrelated-binding": {
+    "binding": "unrelated",
+    "mismatches": {
+      "observation": {
+        "supplied_sha256": "6d847c0055137e0ba2059d5d0c47c1c3f35a20d97ffe35ef605d989c93bdeecb",
+        "target_sha256": "a576df15b2807d40fb02351e78616419e443b63233ea0e710bba4709ef55314b"
+      }
+    },
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "verdict": "indeterminate"
+  }
+}
