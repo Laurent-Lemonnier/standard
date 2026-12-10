@@ -1,0 +1,15 @@
+{
+  "archive": "audit-selective-disclosure-v2.zip",
+  "archive_sha256": "02dbe5e5df158925d51680a21bb7108a68b72d2b1efa6625b5f335cb0a3e903c",
+  "base_case": "deployment/limited",
+  "corpus_commit": "0e1a498b83d3d4314c90669b5ec0ac106e6efa42",
+  "description": "PROPOSAL, NOT RUN. The evidence is the base case's six files, byte for byte, by reference. Nothing is copied or altered.",
+  "files": {
+    "approval.json": "614be4965c7affb61bc2e026a16c7c991e392afd188e244009ca982049d5cc5c",
+    "approval.sig": "8ea67278f0fe8aac5dc12fd267b9c2055272f7a9a9b3bb7d974d922c3a9656e1",
+    "binding.json": "17f9267653de22e5ad97ce05d1b703de53de2437d4e3a3e8d5eba892b57d1989",
+    "binding.sig": "bc4be2d4420a09a235891d3df243374bbcf2fafff1ad28070b4fee1b6645cbb2",
+    "observation.json": "6f890e41967511a6c3a39143652359de30895c90f56745e6c91d5961d8e531de",
+    "observation.sig": "7f88eb630e0a3f5dfb93f597c2023c01429de48e659f1bc1bea32999ac9e6c7f"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "context/independence-basis-absent": {
+    "base_case": "deployment/limited",
+    "binding": "verified",
+    "diagnostics": [
+      "independence_basis_absent"
+    ],
+    "relation": "not_established",
+    "relation_appraisal": "performed",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "status": "proposed, not run",
+    "value_comparison": "not_performed",
+    "verdict": "indeterminate"
+  },
+  "context/observer-standing-not-accepted": {
+    "base_case": "deployment/limited",
+    "binding": "verified",
+    "diagnostics": [
+      "link_standing_not_accepted"
+    ],
+    "relation": "not_established",
+    "relation_appraisal": "performed",
+    "signatures": {
+      "approval": "valid",
+      "binding": "valid",
+      "observation": "valid"
+    },
+    "status": "proposed, not run",
+    "value_comparison": "not_performed",
+    "verdict": "indeterminate"
+  }
+}
