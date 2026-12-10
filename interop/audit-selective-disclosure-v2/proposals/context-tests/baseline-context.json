@@ -1,0 +1,27 @@
+{
+  "description": "PROPOSAL, NOT RUN. The relying context the v2 README already assumes, written out so the two context tests can each be read as one change to it. Under this context deployment/limited gives matches_approval, as pinned.",
+  "independence": {
+    "required": false
+  },
+  "keys": {
+    "approver": {
+      "file": "keys/approver.pem",
+      "sha256": "c3af6f385ed80229bad1a7e2f39b7a6e994189f18490adbfb4af3b4dbced1fda"
+    },
+    "observer": {
+      "file": "keys/observer.pem",
+      "sha256": "e62ed1a310a14ba1e0e03c3896574e98ed8550df7532efe8908dfd3ff7d2fe58"
+    }
+  },
+  "kind": "relying_context",
+  "source": "v2 archive README: 'The test assumes those roles have authority within this scope. In particular, it relies on the observer for the stated observation and the claimed association with the approval.'",
+  "standing": {
+    "approver": {
+      "approved_value": "accepted"
+    },
+    "observer": {
+      "link_assertion": "accepted",
+      "observation": "accepted"
+    }
+  }
+}
